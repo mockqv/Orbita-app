@@ -1,0 +1,3 @@
+# Pasta de storage de imagens (regra imutável 4).
+# Os arquivos de imagem ficam aqui; o banco guarda só o caminho (imagem_url).
+# O conteúdo desta pasta NÃO é versionado (ver .gitignore).

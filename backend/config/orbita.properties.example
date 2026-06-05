@@ -1,0 +1,28 @@
+# ============================================================
+# Órbita — configuração de exemplo
+# ------------------------------------------------------------
+# COPIE este arquivo para "config/orbita.properties" e preencha.
+# O arquivo real (orbita.properties) está no .gitignore e NUNCA
+# deve ser versionado (regra imutável 6).
+#
+# As variáveis de ambiente têm prioridade sobre este arquivo.
+# Equivalentes:
+#   orbita.db.url       -> ORBITA_DB_URL
+#   orbita.db.user      -> ORBITA_DB_USER
+#   orbita.db.password  -> ORBITA_DB_PASSWORD
+#   orbita.crypto.key   -> ORBITA_CRYPTO_KEY
+#   orbita.storage.dir  -> ORBITA_STORAGE_DIR
+# ============================================================
+
+# --- Banco Oracle XE (local) ---
+orbita.db.url=jdbc:oracle:thin:@//localhost:1521/XEPDB1
+orbita.db.user=orbita
+orbita.db.password=TROQUE_ESTA_SENHA
+
+# --- Chave de criptografia AES-256 (Base64 de 32 bytes) ---
+# Gere uma com:  mvn -q exec:java -Dexec.mainClass=orbita.config.GerarChave
+# NÃO use a chave de exemplo abaixo em dados reais — gere a sua.
+orbita.crypto.key=COLE_AQUI_UMA_CHAVE_BASE64_DE_32_BYTES
+
+# --- Pasta de storage de imagens (regra 4) ---
+orbita.storage.dir=storage

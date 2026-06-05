@@ -1,0 +1,32 @@
+# ===== Segredos (NUNCA versionar) =====
+# Regra imutável 6: chaves, senhas de banco e chave de criptografia ficam fora do versionamento.
+config/orbita.properties
+*.env
+.env
+
+# ===== Storage de imagens (regra 4: arquivos fora do banco e fora do versionamento) =====
+storage/*
+!storage/.gitkeep
+
+# ===== Build Maven =====
+target/
+*.class
+dependency-reduced-pom.xml
+
+# ===== IDEs =====
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+bin/
+
+# ===== Sistema =====
+*.log
+.DS_Store
+Thumbs.db
+
+# ==== Claude =====
+/.claude
